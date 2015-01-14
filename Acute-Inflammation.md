@@ -31,3 +31,12 @@ Inflammation itself serves a function to destroy, dilute, or wall-off an injurio
 * calor = heat
 * dalor = pain
 * loss of function
+
+Symptom|Cause
+-------|-----
+Vasodilation|prostaglandins, NO
+Increased vascular permeability|Vasoactive amines (histamine, serotonin); C3a and C5a; Bradykinin; Leukotrienes C4, D4, E4
+Chemotaxis, leukocyte activation|C5a; Leukotriene B4; Bacterial products; Cytokines
+Tissue damage|Neutrophil and macrophage lysosomal enzymes; Oxygen metabolites; NO
+Fever	|IL-1, IL-6, TNF; Prostaglandins PGE2
+Pain	|Prostaglandins PGE2; Bradykin
