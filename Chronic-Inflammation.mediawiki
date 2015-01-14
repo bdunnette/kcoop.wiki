@@ -1,0 +1,114 @@
+== Chronic Inflammation ==
+*'''Serous inflammation''' - marked by outpouring of thin fluid that is derived from either the blood serum or the secretions of mesothelial cells lining the peritoneal, pleural, and pericardial cavities.
+**eg. skin blister from burn
+*'''Fibrinous inflammation''' - serous fluid and plasma proteins.  Seen in infections of pleural cavity. Fibrin is precipitated and causes a shaggy exudate over the surface which can cause the parietal and visceral surfaces to stick together.  Repair can impair the functions of lungs
+*'''Suppurative/purulent inflammation''' - serous, fibrinous, and purulent exudate.  Common with Staph infections
+**eg. acute appendicitis
+*'''Ulcer''' - local defect of the surface of an organ or tissue, produced by sloughing of inflammatory necrotic tissue
+
+*Following acute inflammation, a tissue can either be repaired or proceed to chronic inflammation. 
+*Chronic inflammation is noted by a predominance of mononuclear inflammatory cells (lymphocytes and macrophages) and is a host repairative response. 
+*A distinctive pattern of chronic inflammation, known as granulomatous inflammation, is noted by a predominance of activated macrophages of epithelioid appearance that often form granulomas. 
+**This may result from an infection such as tuberculosis. 
+*Can occur without prior acute inflammation (Tb, viruses, silica, asbestos, rheumatoid arthritis)
+*Repair can occur in both acute and chronically inflamed tissue. 
+**Repair results from the conversion of coagulated blood, exudate, or dead tissues into a fibrous replacement (organization step - scarring) followed by the complete resorption of debris and restitution of the structure (resolution). 
+**A tissue may not follow all of these steps and may skip or stall at different phases.
+
+'''Cells and mediators
+*Lymphocytes, plasma cells, and macrophages
+*Proliferation of fibroblasts and small blood vessels
+*increased connective tisuue
+*tissue destruction
+
+'''Mononuclear phagocytes (M&phi;/MOs/histiocytes)
+*all come from the same cell line by differentiate depending on environment
+**from the mononuclear phagocyte system (marrow, peripheral blood, tissue)
+*'''Abilities
+**mobile
+**phago and pinocytosis
+**can become activated
+**secretions
+**#toxic oxygen metabolites
+**#proteases
+**#neutrophil chemotactic factors
+**#coagulation factors
+**#amino acid metabolites
+**#NO
+**#growth factors (Fibroblast growth factor, TGF)
+**#fibrogenic cytokines
+**#remodeling collagenases
+**#'''IL-12
+**#*activates NK and T cells
+**#*induces production of i&gamma;
+**#*pushes uncommitted T cells toward a cell mediated response
+*'''functions
+*#produce toxic, biologically active substances
+*#cause influx of other cells (M&phi; and lymphocytes)
+*#fibroblast proliferation and collagen deposition
+*#phagocytosis
+
+'''Lymphocytes
+*produce i&gamma; and other non-immune factors such as endotoxin → stimulate activation and differentiation of M&phi;
+*first to respond to viral infections
+
+'''Plasma cells
+*produces antibodies
+
+'''Eosinophils
+*granules contain Major Basic Protein (MBP) (toxic to parasites and lyses mammalian epithelial cells)
+
+'''Chronic Granulomatous Inflammation
+*defined by presence of small granulomas - collections of modified epitheliod histiocytes and giant cells surrounded by a rim of lymphocytes
+*occur in response to various diseases: foreign body, Tb, sarcoidosis
+*2 factors required for formation:
+*#presence of indigestible organisms or particles
+*#cell mediated immunity
+*outcome
+*#resolution/regeneration/restitution of normal structure
+*#Repair/organization/healing by connective tissue/fibrosis/scarring
+
+'''Resolution''' - return of tissue to normal state
+*required: removal of offending agent, regenerative ability of surviving cells, intact stromal framework
+*regeneration ability
+*#'''labile cells''' - continue to proliferate throughout life
+*#*gut, skin, bone marrow
+*#'''stable cells''' - cells which retain the capacity to proliferate throughout life but usually do not unless stimulated
+*#*liver, kidney, pancreas, bone
+*#'''permanent cells''' - cells which can not reproduce themselves after birth
+*#*neurons, cardiac and skeletal muscle
+
+'''Repair/organization/healing''' - scarring
+*results from damage to both parenchymal cells stromal framework
+*'''granulation tissue''' - early specialized vascular and fibrous tissue
+*'''Requires:
+*#angiogenesis or neovascularization (target of cancer research)
+*#migration and proliferation of fibroblasts
+*#deposition of ECM - breakdown and redeposition leads to scar formation and remodeling
+*#remodeling or maturation and organization of the new fibrous tissue
+*Wound healing
+*#healing by primary intention (primary union) - bridging of epithelial cells
+*#healing by secondary intention (secondary union) - epithelial cells cannot bridge, hole is filled by granulation tissue
+*'''Time frame
+*#'''First hours:''' fibrin clot forms
+*#'''24 hours:''' PMNs appear
+*#'''24-48 hours:''' Basal cells at edges proliferate and start to migrate along the cut margins of the dermis
+*#'''Day 3:''' Macrophages replace PMNs and granulation tissue invades incision space.  Epithelial cell proliferation continues
+*#'''Day 5:''' Incision space is filled with granulation tissue.  Neovasculariztion is maximal.  Collagen fibrils bridge the gap. Epidermis recovers its normal thickness
+*#'''1 week:''' would strength is 10% of unwounded skin
+*#'''2 weeks:''' Continued proliferation of fibroblasts and accumulation of collagen.  Edema, new vesels, and inflammatory infiltrates are absent
+*#'''1 month:''' Scar covered by intact normal epithelium.  Tensile strength increases with addtional time
+*#'''3 months:''' 70-80% tensile strength of unwounded skin
+
+'''Pathological influences in inflammation and wound repair
+*protein deficiency
+*vitamin deficiency
+*steroids
+*infection (most important cause of delay in healing)
+*rupture (picking the scab)
+*aberrations in growth
+**'''keloid''' - excessive amounts of collagen
+**'''Proud flesh''' - Excessive amounts of granulation tissue
+**'''fibromatoses''' - Uncontrolled proliferation of fibroblasts
+
+{{YR1Path Lectures}}
