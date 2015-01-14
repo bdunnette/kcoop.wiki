@@ -1,3 +1,3 @@
 # Lectures
-## [Acute Inflammation](./Acute Inflammation)
-## [Chronic Inflammation](./Chronic Inflammation)
+* [Acute Inflammation](./Acute Inflammation)
+* [Chronic Inflammation](./Chronic Inflammation)
