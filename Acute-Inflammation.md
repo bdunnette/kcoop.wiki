@@ -7,9 +7,9 @@ Inflammation, tissue response, and repair has three main stages:
 1. repair/granulation tissue.
 
 Inflamed fluid can be defined in two ways: as exudate or transudate.
-* An exudate is a protein-rich, high specific-gravity (>1.020) fluid found in areas with increased vascular permeability.
+* An **exudate** is a **protein-rich**, high specific-gravity (>1.020) fluid found in areas with increased vascular permeability.
   * pus = purulent exudate rich in leukocytes and parenchymal cell debris
-* A transudate is a fluid with low protein content, low specific-gravity (<1.012) fluid resulting from decreased osmotic pressure or increased hydrostatic pressure. It does not require a change in vascular permeability.
+* A **transudate** is a fluid with **low protein content**, low specific-gravity (<1.012) fluid resulting from decreased osmotic pressure or increased hydrostatic pressure. It does not require a change in vascular permeability.
 
 Inflammation itself serves a function to destroy, dilute, or wall-off an injurious agent.
 
