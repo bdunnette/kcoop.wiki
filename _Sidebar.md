@@ -1,6 +1,6 @@
 # Year 1
 ## Physiology
-## Pathology
+## [Pathology](./Year 1 Pathology)
 ## Pharmacology
 
 # Year 2
